@@ -1,8 +1,8 @@
 # Hi there, I'm Devian 👋
 
-### DevOps Engineer | AWS | Aspiring Cloud Architect
+### DevOps Engineer
 
-Born in Colombia 🇨🇴 and raised in Barcelona 📍. Passionate and in love with new technologies. One of my biggest motivations is to learn. I love attending developer meetups, conferences and workshops, and sharing knowledge.
+Born in Colombia and raised in Barcelona 📍. Passionate and in love with new technologies. One of my biggest motivations is to learn. I love attending developer meetups, conferences and workshops, and sharing knowledge.
 
 ## 🚀 About me
 
