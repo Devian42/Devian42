@@ -11,6 +11,13 @@ Born in Colombia and raised in Barcelona 📍. Passionate and in love with new t
 - 📚 Always learning something new
 - 🤝 Happy to connect and share knowledge
 
+I've had the opportunity to work at companies such as:
+
+- 🏦 **Banking:** CaixaBank · TSB Bank
+- 🏭 **Industrial & Automotive:** Schindler · SEAT
+- 💊 **Pharma:** Roche
+- 💻 **Technology:** Fujitsu · HP
+
 ## 🛠️ Skills
 
 ### ☁️ Cloud & Infrastructure as Code
