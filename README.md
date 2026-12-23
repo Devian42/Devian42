@@ -2,8 +2,6 @@
 
 ### DevOps Engineer
 
-Born in Colombia and raised in Barcelona 📍. Passionate and in love with new technologies. One of my biggest motivations is to learn. I love attending developer meetups, conferences and workshops, and sharing knowledge.
-
 ## 🚀 About me
 
 - ⚙️ DevOps focused on **AWS**
