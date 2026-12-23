@@ -1,6 +1,4 @@
-# Hi there, I'm Devian 👋
-
-### DevOps Engineer
+# Hi there, I'm Andres Devia, DevOps Engineer 👋
 
 ## 🚀 About me
 
